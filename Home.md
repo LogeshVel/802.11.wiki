@@ -107,6 +107,8 @@ The PHY Layers of 802.11
 
 - direct-sequence spread-spectrum (DSSS)
 
+- High rate direct-sequence spread-spectrum (HR/DSSS)
+
 - orthogonal frequency division multiplexing (OFDM)
 
 ## Spread Spectrum
