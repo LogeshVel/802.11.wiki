@@ -12,6 +12,13 @@ After encoding the data appropriately, the physical layer actually transmits the
 
 **PHY layer of ethernet are Cables and for wireless it is radios**
 
+PHY layer of wireless
+
+![image](https://user-images.githubusercontent.com/69865283/201811617-9933462d-df81-45ae-a111-2a63270d947b.png)
+
+
+
+
 # Data Link Layer - Layer 2
 
 Has 2 sub layers
