@@ -15,7 +15,14 @@ Has 2 sub layers
 
 - Logical Link Control Sublayer (LLC - 802.2) , which is responsible for managing communications links and handling frame traffic. The general interface between the network layer (IP, IPX, etc) and the data link layer (Ethernet, Token Ring, Wireless etc).  It is responsible for flow and error control. The LLC acts like a software bus allowing multiple higher layer protocols to access one or more lower layer networks. For example, if you have a server with multiple network interface cards, the LLC will forward packers from those upper layer protocols to the appropriate network interface. This allows the upper layer protocols to not need specific knowledge of the lower layer networks in use.
 
-- MAC Sublayer, which governs protocol access to the physical network medium. 
+This upper sublayer defines the software processes that provide services to the network layer protocols. It places information in the frame that identifies which network layer protocol is being used for the frame. This information allows multiple Layer 3 protocols, such as IPv4 and IPv6, to utilize the same network interface and media.
+
+- MAC Sublayer, which governs protocol access to the physical network medium. This lower
+sublayer defines the media access processes performed by the hardware. It provides data link layer addressing and delimiting of data according to the physical signaling requirements of the medium and the type of data link layer protocol in use.
+
+
+![image](https://user-images.githubusercontent.com/69865283/201810101-f93f55a7-4a93-419a-8773-89dfe76ff41a.png)
+
 
 [Reference](http://www.tcpipguide.com/free/t_DataLinkLayerLayer2.htm)
 
