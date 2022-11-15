@@ -87,6 +87,36 @@ Token ring utilizes a Multi-station Access Unit (MAU) as a central wiring hub. T
 Wireless LANs primarily use CSMA/CA - Carrier Sense Multiple Access/Collision Avoidance. It has a "listen before talk" method of minimizing collisions on the wireless network. This results in less need for retransmitting data.
 
 
+# Ethernet vs Wireless
+
+![image](https://user-images.githubusercontent.com/69865283/201815930-97e93ed9-1443-459f-bb32-30b4c2664b8d.png)
+
+> 802.3 is the specification for a Carrier Sense Multiple Access network with Collision Detection (CSMA/CD)
+
+> 802.5 is the Token Ring specification
+
+> 802.11 is just another link layer that can use the 802.2/LLC encapsulation
+
+The PHY layer for the Ethernet and Token rings are same cables.
+
+But for the Wireless the PHY layer is Radio waves.
+
+The PHY Layers of 802.11 
+
+- frequencyhopping spread-spectrum (FHSS)
+
+- direct-sequence spread-spectrum (DSSS)
+
+- orthogonal frequency division multiplexing (OFDM)
+
+## Spread Spectrum
+
+![image](https://user-images.githubusercontent.com/69865283/201816648-6c3d7f55-0469-4871-9cd2-c04daaccaeaf.png)
+
+Telecommunications techniques in which a signal is transmitted in a bandwidth considerably greater than the frequency content of the original information. 
+
+Frequency hopping, direct sequence spreading, time scrambling, and combinations of these techniques are forms of spread spectrum.
+
 
 
 
