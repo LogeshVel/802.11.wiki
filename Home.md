@@ -12,12 +12,6 @@ After encoding the data appropriately, the physical layer actually transmits the
 
 **PHY layer of ethernet are Cables and for wireless it is radios**
 
-PHY layer of wireless
-
-![image](https://user-images.githubusercontent.com/69865283/201811617-9933462d-df81-45ae-a111-2a63270d947b.png)
-
-
-
 
 # Data Link Layer - Layer 2
 
@@ -37,6 +31,27 @@ sublayer defines the media access processes performed by the hardware. It provid
 [Reference](http://www.tcpipguide.com/free/t_DataLinkLayerLayer2.htm)
 
 [Must read resource](https://www.cbtnuggets.com/blog/technology/networking/l1-l2-vs-l3-whats-the-difference)
+
+**Radiotap Headers of wireless**
+
+![image](https://user-images.githubusercontent.com/69865283/201813201-2916bda7-beac-4be8-a145-e679f5fe3f34.png)
+
+The **802.11 plus Radiotap header** gives you Radiotap link-layer information followed by an 802.11 frame. Radiotap is a common mechanism for drivers to supply additional information about received frames to user space applications, or for user space applications to the driver for frames that will be transmitted. The Radiotap header format allows to include an arbitrary number of fields, which means that some fields might or might not be present depending on the driver’s implementation.
+
+**Frame Headers of wireless**
+
+![image](https://user-images.githubusercontent.com/69865283/201814849-bd377729-cbde-4a75-ad10-e034b9c3ce58.png)
+
+
+[Link Layer Header types](https://www.intuitibits.com/2015/04/06/link-layer-header-types/)
+
+**Link layer headers of ethernet**
+
+![image](https://user-images.githubusercontent.com/69865283/201813716-4a1f2721-227f-4697-b2cd-ad0d2a159511.png)
+
+## Frame formats of ethernet and wifi
+
+![image](https://user-images.githubusercontent.com/69865283/201814763-48bb4502-fe7f-4dc6-b0ba-5c68744204ad.png)
 
 
 # 802.3 Ethernet
