@@ -28,9 +28,9 @@ sublayer defines the media access processes performed by the hardware. It provid
 ![image](https://user-images.githubusercontent.com/69865283/201810101-f93f55a7-4a93-419a-8773-89dfe76ff41a.png)
 
 
-[Reference](http://www.tcpipguide.com/free/t_DataLinkLayerLayer2.htm)
+[Data Link Layer - TCP/IP guide](http://www.tcpipguide.com/free/t_DataLinkLayerLayer2.htm)
 
-[Must read resource](https://www.cbtnuggets.com/blog/technology/networking/l1-l2-vs-l3-whats-the-difference)
+[CBT Nuggets - L1, L2 L3](https://www.cbtnuggets.com/blog/technology/networking/l1-l2-vs-l3-whats-the-difference)
 
 **Radiotap Headers (PHY) of wireless**
 
