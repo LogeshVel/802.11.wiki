@@ -10,6 +10,8 @@ After encoding the data appropriately, the physical layer actually transmits the
 
 **Ethernet, Wireless works in Layer 1 primarily. Also, the MAC sublayer of the Data Link layer**
 
+**PHY layer of ethernet are Cables and for wireless it is radios**
+
 # Data Link Layer - Layer 2
 
 Has 2 sub layers
