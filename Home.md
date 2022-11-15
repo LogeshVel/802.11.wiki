@@ -32,7 +32,7 @@ sublayer defines the media access processes performed by the hardware. It provid
 
 [Must read resource](https://www.cbtnuggets.com/blog/technology/networking/l1-l2-vs-l3-whats-the-difference)
 
-**Radiotap Headers of wireless**
+**Radiotap Headers (PHY) of wireless**
 
 ![image](https://user-images.githubusercontent.com/69865283/201813201-2916bda7-beac-4be8-a145-e679f5fe3f34.png)
 
@@ -45,7 +45,7 @@ The **802.11 plus Radiotap header** gives you Radiotap link-layer information fo
 
 [Link Layer Header types](https://www.intuitibits.com/2015/04/06/link-layer-header-types/)
 
-**Link layer headers of ethernet**
+**Frame Headers of ethernet**
 
 ![image](https://user-images.githubusercontent.com/69865283/201813716-4a1f2721-227f-4697-b2cd-ad0d2a159511.png)
 
