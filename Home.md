@@ -8,6 +8,7 @@ The physical layer is responsible for various encoding and signaling functions t
 
 After encoding the data appropriately, the physical layer actually transmits the data, and of course, receives it. Note that this applies equally to wired and wireless networks, even if there is no tangible cable in a wireless network!
 
+**Ethernet, Wireless works in Layer 1 primarily. Also, the MAC sublayer of the Data Link layer**
 
 # Data Link Layer - Layer 2
 
@@ -25,6 +26,9 @@ sublayer defines the media access processes performed by the hardware. It provid
 
 
 [Reference](http://www.tcpipguide.com/free/t_DataLinkLayerLayer2.htm)
+
+[Must read resource](https://www.cbtnuggets.com/blog/technology/networking/l1-l2-vs-l3-whats-the-difference)
+
 
 # 802.3 Ethernet
 
