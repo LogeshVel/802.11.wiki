@@ -24,6 +24,8 @@ This upper sublayer defines the software processes that provide services to the 
 - MAC Sublayer, which governs protocol access to the physical network medium. This lower
 sublayer defines the media access processes performed by the hardware. It provides data link layer addressing and delimiting of data according to the physical signaling requirements of the medium and the type of data link layer protocol in use.
 
+![image](https://user-images.githubusercontent.com/69865283/201955892-358fc626-53db-4a3b-b2a8-31ab3085077c.png)
+
 
 ![image](https://user-images.githubusercontent.com/69865283/201810101-f93f55a7-4a93-419a-8773-89dfe76ff41a.png)
 
@@ -65,6 +67,17 @@ The original 802.3 standard is 10 Mbps (Megabits per second). 802.3u defined the
 Commonly, Ethernet networks transmit data in packets, or small bits of information. A packet can be a minimum size of 72 bytes or a maximum of 1518 bytes.
 
 The most common topology for Ethernet is the star topology.
+
+![image](https://user-images.githubusercontent.com/69865283/201956060-f7c47064-4dbd-4eef-b2aa-eb7469602088.png)
+
+![image](https://user-images.githubusercontent.com/69865283/201956117-40fe04a3-b8dd-4455-b790-25d1ff0045c7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/201956186-53ff5beb-6f8f-41d2-a8aa-ef2b49665a47.png)
+
+![image](https://user-images.githubusercontent.com/69865283/201956324-0bd4b409-f563-41d0-a954-f1235916cbe5.png)
+
+![image](https://user-images.githubusercontent.com/69865283/201956401-00849f9e-04f4-414b-969c-cebaf2a9806a.png)
+
 
 # 802.5 Token Ring
 
