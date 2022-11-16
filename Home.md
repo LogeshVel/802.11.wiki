@@ -2,6 +2,8 @@
 
 [802.11 Wireless Networks: The Definitive Guide](https://paginas.fe.up.pt/~ee05005/tese/arquivos/ieee80211.pdf)
 
+[802.11 Overview - mrncciew](https://mrncciew.com/2014/09/23/cwap-802-11-overview/)
+
 # PHY Layer - Layer 1
 
 The physical layer is responsible for various encoding and signaling functions that transform the data from bits that reside within a computer or other device into signals that can be sent over the network.
