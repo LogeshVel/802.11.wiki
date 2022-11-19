@@ -5,6 +5,8 @@ The most power-hungry components in RF systems are the amplifiers used to boost 
 802.11 stations can maximize battery life by shutting down the radio transceiver and sleeping periodically. **During sleeping periods, access points buffer any unicast frames for sleeping stations.**
 These frames are announced by subsequent Beacon frames. To retrieve buffered frames, newly awakened stations use **PS-Poll frames**. 
 
+[Power management - mrncciew](https://mrncciew.com/2014/10/14/cwap-802-11-power-management/)
+
 [PS-Poll - mrncciew](https://mrncciew.com/2014/11/01/cwap-802-11-ctrl-ps-poll/)
 
 ## Immediate response
