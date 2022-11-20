@@ -75,6 +75,15 @@ The Type-Data field is a variable field that must be interpreted according to th
 
 ![image](https://user-images.githubusercontent.com/69865283/202903717-5dd77403-5c78-4cfb-8e78-ef783523e64a.png)
 
+# EAP Success and Failure
+
+![image](https://user-images.githubusercontent.com/69865283/202903880-9e2217a9-ca7c-4152-b860-be2761f876fe.png)
+
+## Sample EAP Exchange 
+
+![image](https://user-images.githubusercontent.com/69865283/202903927-4634a109-c33b-495b-9aa8-b3fd43b8c7ed.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202903948-467a055c-a63e-4fe5-85d2-8da14d69fafc.png)
 
 
 
