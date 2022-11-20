@@ -85,6 +85,8 @@ WPA has two main components
 
 ![image](https://user-images.githubusercontent.com/69865283/202892543-9eec8dc3-aa5b-4a02-9941-a140a003e6d9.png)
 
+### WPA/WPA2 PSK/Enterprise
+
 ![image](https://user-images.githubusercontent.com/69865283/202892631-abe62993-78b2-4113-b1e4-308c5d2b0109.png)
 
 
