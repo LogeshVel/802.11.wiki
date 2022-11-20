@@ -47,6 +47,7 @@ Dynamic WEP refers to the combination of 802.1x technology and the Extensible Au
 
 The dynamic change idea made it into 802.11i as part of [TKIP](https://www.networxsecurity.org/members-area/glossary/t/tkip.html).
 
+[Dynamic WEP](https://www.cisco.com/assets/sol/sb/WAP321_Emulators/WAP321_Emulator_v1.0.0.3/help/Wireless11.html)
 
 
 
