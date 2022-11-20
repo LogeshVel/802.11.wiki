@@ -20,6 +20,21 @@ The two widely used standards were WEP-40 and WEP-104.
 
 - In WEP-104, a 104 bit WEP key is concatenated with the 24 bit initialization vector, to generate a 128 bit RC4 key.
 
+![image](https://user-images.githubusercontent.com/69865283/202890946-18ae1101-2721-4cda-ba76-273932f8bd3c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202891008-cd1b90d2-1ebc-4f2e-b54a-f38e8a26aa74.png)
+
+In the Open system, the AP will send the WEP key to the client.
+
+![image](https://user-images.githubusercontent.com/69865283/202891049-b9d2cd97-42ef-4d23-b8a0-5ab1465e74e6.png)
+
+IV is unique for every new msg that has been sent. But the issue is that we have only 24bit for IV in WEP-40 So once we are able to capture the packets long enough to completely use the 24 bit then the IV starts to duplicate then we could use cryptanalysis to derive the WEP key.
+
+![image](https://user-images.githubusercontent.com/69865283/202891251-0ce4bd67-5e62-4dc7-8352-20a23c5a8a6c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202891355-18b95162-eabe-43e2-975c-c199d0f841c6.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202891462-40449afd-adf4-40aa-960b-b7f931d02403.png)
 
 
 ![image](https://user-images.githubusercontent.com/69865283/202890148-07bc0871-7f92-4866-81fb-654a620608b7.png)
