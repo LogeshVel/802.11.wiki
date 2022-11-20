@@ -39,6 +39,18 @@ IV is unique for every new msg that has been sent. But the issue is that we have
 
 ![image](https://user-images.githubusercontent.com/69865283/202890148-07bc0871-7f92-4866-81fb-654a620608b7.png)
 
+## Dynamic WEP
+
+Implemented non-standard fixes for WEP
+
+Dynamic WEP refers to the combination of 802.1x technology and the Extensible Authentication Protocol. Dynamic WEP changes WEP keys dynamically. It is a vendor-specific feature.
+
+The dynamic change idea made it into 802.11i as part of [TKIP](https://www.networxsecurity.org/members-area/glossary/t/tkip.html).
+
+
+
+
+
 
 
 
