@@ -83,10 +83,13 @@ WPA has two main components
 
 ![image](https://user-images.githubusercontent.com/69865283/202892388-7aeeabcd-aa01-45f3-8f3c-27f6a1fa7b91.png)
 
+![image](https://user-images.githubusercontent.com/69865283/202892543-9eec8dc3-aa5b-4a02-9941-a140a003e6d9.png)
 
 
 ## WPA3
 
+![image](https://user-images.githubusercontent.com/69865283/202892498-4ad099df-8f72-413e-aecf-84f50c8a9640.png)
 
+![image](https://user-images.githubusercontent.com/69865283/202892573-8e5b04fd-6ffa-4d8e-a2c0-582b67c0a2ac.png)
 
 
