@@ -6,6 +6,8 @@ The two most common types of wireless encryption are Wired Equivalent Privacy (W
 
 ## Wired Equivalent Privacy - WEP
 
+```IV and RC4 encryption```
+
 > WEP (Wired Equivalent Privacy) is the oldest and most common Wi-Fi security protocol.
 
 WEP relies on a secret key that is shared between a mobile station (eg. a laptop with a wireless ethernet card) and an access point (ie. a base station). The secret key is used to encrypt packets before they are transmitted.
@@ -52,9 +54,14 @@ The dynamic change idea made it into 802.11i as part of [TKIP](https://www.netwo
 
 ## 802.11i - WPA
 
+```Longer IV and RC4 encryption, Each clients gets new keys with TKIP```
+
 > The Temporal Key Integrity Protocol (TKIP) was adopted for WPA. 
 
 > TKIP employs a per-packet key, which means that it dynamically generates a new 128-bit key for each packet and thus prevents the types of attacks that compromised WEP. 
+
+![image](https://user-images.githubusercontent.com/69865283/202892426-29253c33-8f8b-4c28-b07b-413dbc97c67d.png)
+
 
 WPA has two main components
 
@@ -63,4 +70,23 @@ WPA has two main components
 - The authentication component uses 802.1x and an authentication server to provide user-level access.
 
 ![image](https://user-images.githubusercontent.com/69865283/202891975-ed70200e-2c2e-4717-815b-c5503eef4931.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202892185-824bff15-2176-4431-98ae-fb2057b72ada.png)
+
+
+
+## WPA2
+
+```CCMP with AES encryption```
+
+![image](https://user-images.githubusercontent.com/69865283/202892337-e6edc1cf-a395-4578-8eb6-5c4d7b8d67e7.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202892388-7aeeabcd-aa01-45f3-8f3c-27f6a1fa7b91.png)
+
+
+
+## WPA3
+
+
+
 
