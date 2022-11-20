@@ -24,7 +24,7 @@ The two widely used standards were WEP-40 and WEP-104.
 
 ![image](https://user-images.githubusercontent.com/69865283/202891008-cd1b90d2-1ebc-4f2e-b54a-f38e8a26aa74.png)
 
-In the Open system, the AP will send the WEP key to the client.
+In the Open system, The key exchange mechanism is not correctly mentioned but the key must be staticly configured on the AP and Client.
 
 ![image](https://user-images.githubusercontent.com/69865283/202891049-b9d2cd97-42ef-4d23-b8a0-5ab1465e74e6.png)
 
@@ -50,8 +50,17 @@ The dynamic change idea made it into 802.11i as part of [TKIP](https://www.netwo
 [Dynamic WEP](https://www.cisco.com/assets/sol/sb/WAP321_Emulators/WAP321_Emulator_v1.0.0.3/help/Wireless11.html)
 
 
+## 802.11i - WPA
 
+> The Temporal Key Integrity Protocol (TKIP) was adopted for WPA. 
 
+> TKIP employs a per-packet key, which means that it dynamically generates a new 128-bit key for each packet and thus prevents the types of attacks that compromised WEP. 
 
+WPA has two main components
 
+- The Temporal Key Integrity Protocol (TKIP) addresses the privacy concerns via enhanced encryption schemes.
+
+- The authentication component uses 802.1x and an authentication server to provide user-level access.
+
+![image](https://user-images.githubusercontent.com/69865283/202891975-ed70200e-2c2e-4717-815b-c5503eef4931.png)
 
