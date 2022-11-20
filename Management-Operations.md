@@ -125,8 +125,23 @@ As a result of preauthentication, stations can reassociate with access points im
 
 ![image](https://user-images.githubusercontent.com/69865283/202906800-2e90426d-f90c-4b7b-ac5b-deabaa393b74.png)
 
+# Timer Synchronization
+
+![image](https://user-images.githubusercontent.com/69865283/202907061-03b8edac-91fa-4f2e-a140-e8e39ac3a485.png)
+
+## Infrastructure Timing Synchronization
+
+The ease of power management in an infrastructure network is based on the use of access points as central coordinators for data distribution and power management functions. Timing in infrastructure networks is quite similar. Access points are responsible for maintaining the TSF time, and any stations associated with an access point must simply accept the **access point's TSF as valid**.
 
 
+When access points prepare to transmit a Beacon frame, the access point timer is copied into the Beacon's timestamp field. Stations associated with an access point accept the timing value in any received Beacons, but they may add a small offset to the received timing value to account for local processing by the antenna and transceiver. Associated stations maintain local TSF timers so they can miss a Beacon frame and still remain
+roughly synchronized with the global TSF. The wireless medium is expected to be noisy, and Beacon frames are unacknowledged. Therefore, missing a Beacon here and there is to be expected, and the local TSF timer mitigates against the occasional loss of Beacon frames. 
+
+## IBSS Timing Synchronization
+
+IBSSs lack a central coordination point, so the Beacon process is distributed.
+
+![image](https://user-images.githubusercontent.com/69865283/202907210-e241789f-7570-4b4d-9be7-e636d9a2ecc5.png)
 
 
 
