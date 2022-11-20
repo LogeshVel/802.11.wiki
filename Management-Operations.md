@@ -71,6 +71,69 @@ frames.
 
 A scan report is generated at the conclusion of a scan. The report lists all the BSSs that the scan discovered and their parameters. The complete parameter list enables the scanning station to join any of the networks that it discovered.
 
+## Beacon interval
+
+Each BSS can transmit Beacon frames at its own specific interval, measured in TUs. 
+
+## DTIM period
+
+DTIM frames are used as part of the power-saving mechanism.
+
+## Timing parameters 
+ 
+Two fields assist in synchronizing the station's timer to the timer used by a BSS. The Timestamp field indicates the value of the timer received by the scanning station; the other field is an offset to enable a station to match timing information to join a particular BSS.
+
+## PHY parameters, CF parameters, and IBSS parameters 
+
+Channel information is included in the physical-layer parameters. 
+
+## BSSBasicRateSet
+
+The basic rate set is the list of data rates that must be supported by any station wishing to join the network. Stations must be able to receive data at all the rates listed in the set. The basic rate set is composed of the mandatory rates in the Supported Rates information element of management frames
+
+# Joining
+
+![image](https://user-images.githubusercontent.com/69865283/202906224-bba6b380-2ca8-4ade-90f2-3558dc9a04e5.png)
+
+# Authentication
+
+## Open-System Authentication
+
+![image](https://user-images.githubusercontent.com/69865283/202906594-7f7d342e-afe4-495b-83e6-41adc1bb57b0.png)
+
+![image](https://user-images.githubusercontent.com/69865283/202906598-0363126e-ba8a-4709-8bfd-654a93d792cd.png)
+
+## Shared-Key Authentication
+
+![image](https://user-images.githubusercontent.com/69865283/202906620-3f3f1eaa-001c-42d4-9429-724167621361.png)
+
+## Preauthentication
+
+Stations must authenticate with an access point before associating with it, but nothing in 802.11 requires that authentication take place immediately before association. Stations can authenticate with several access points during the scanning process so that when association is required, the station is already authenticated. This is called preauthentication. 
+
+As a result of preauthentication, stations can reassociate with access points immediately upon moving into their coverage area, rather than having to wait for the authentication exchange.
+
+# Association
+
+![image](https://user-images.githubusercontent.com/69865283/202906748-cb5b88a8-6910-452b-97e4-61545476831e.png)
+
+## Association procedure
+
+![image](https://user-images.githubusercontent.com/69865283/202906776-1b11dc2a-9b03-4921-8d08-41e7b47514ea.png)
+
+## Reassociation Procedure
+
+![image](https://user-images.githubusercontent.com/69865283/202906800-2e90426d-f90c-4b7b-ac5b-deabaa393b74.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
