@@ -34,6 +34,8 @@ A contention-based protocol (CBP) is a communications protocol for operating wir
 
 ![image](https://user-images.githubusercontent.com/69865283/202945170-0564dcdd-58f2-4122-af9e-cff0bd6c8d03.png)
 
+![image](https://user-images.githubusercontent.com/69865283/202950100-365f70ad-f0d1-433b-9f3f-7af55164a1ed.png)
+
 
 [Wireless Collision Avoidance – CSMA/CA Though DCF/EDCF](https://howiwifi.com/2020/06/30/wireless-contention-mechanisms/)
 
