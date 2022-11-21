@@ -1,3 +1,5 @@
+**Contention is a media access method that is used to share a broadcast medium. In contention, any computer in the network can transmit data at any time (first come-first served).**
+
 ![image](https://user-images.githubusercontent.com/69865283/202945030-de33cf65-8593-4587-8166-e609f6d38bac.png)
 
 
