@@ -2,10 +2,18 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/202945030-de33cf65-8593-4587-8166-e609f6d38bac.png)
 
+![image](https://user-images.githubusercontent.com/69865283/203081917-1510c88a-6e0d-4ee9-8070-2219cedf1ed4.png)
+
 
 # Contention Free Access using PCF
 
-> Mostly not implemented
+![image](https://user-images.githubusercontent.com/69865283/203085473-d3d04819-7ccc-4c46-90bf-0ab2fb117738.png)
+
+
+**PCF media access method has the higher priority than the DCF scheme**
+
+![image](https://user-images.githubusercontent.com/69865283/203084578-6031bdf8-1528-43f6-9ca5-60afeb678983.png)
+
 
 ![image](https://user-images.githubusercontent.com/69865283/202944931-1b325efc-7021-46d1-80a7-5bf6a5dbcfbb.png)
 
@@ -58,6 +66,8 @@ This frame brings together the data transmission, polling feature, and acknowled
 
 This is the same as the CF-End frame but also acknowledges the previously transmitted Data frame. 
 
+![image](https://user-images.githubusercontent.com/69865283/203084798-60459f8f-1254-4362-82b0-0df423d514ad.png)
+
 
 ## Examples
 
@@ -65,6 +75,9 @@ FDMA, CDMA, SDMA and TDMA are examples of contention-free MAC protocols.
 
 
 # Contention Based Access using DCF
+
+![image](https://user-images.githubusercontent.com/69865283/203085412-87804a2c-42b9-441d-a928-0f32573e9cab.png)
+
 
 A contention-based protocol (CBP) is a communications protocol for operating wireless telecommunication equipment that allows many users to use the same radio channel without pre-coordination. The "listen before talk" operating procedure in IEEE 802.11 is the most well known contention-based protocol.
 
@@ -78,6 +91,8 @@ A contention-based protocol (CBP) is a communications protocol for operating wir
 ![image](https://user-images.githubusercontent.com/69865283/202945170-0564dcdd-58f2-4122-af9e-cff0bd6c8d03.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/202950100-365f70ad-f0d1-433b-9f3f-7af55164a1ed.png)
+
+![image](https://user-images.githubusercontent.com/69865283/203085051-2e82dbfa-2fb3-4a64-85cb-690ad88d8915.png)
 
 
 [Wireless Collision Avoidance – CSMA/CA Though DCF/EDCF](https://howiwifi.com/2020/06/30/wireless-contention-mechanisms/)
