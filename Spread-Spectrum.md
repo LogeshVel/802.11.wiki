@@ -67,6 +67,65 @@ Direct-sequence systems spread the power out over a wider frequency band using m
 
 The real advantage to direct-sequence transmission is that the technique is readily adaptable to much higher data rates than frequency-hopping networks.
 
+Direct-sequence transmission is an alternative spread-spectrum technique that can be used to transmit a signal over a much wider frequency band.
+
+Changes in the radio carrier are present across a wide band, and receivers can perform correlation processes to look for changes.
+
+![image](https://user-images.githubusercontent.com/69865283/203679067-54a49a74-55fb-4a97-b252-c6b9d2d2e3ab.png)
+
+> The Narrow band signal(all data in a single frequency) is spreaded across the wider band.
+
+At the left is a traditional **narrowband radio signal**. It is processed by a spreader, which applies a mathematical transform to take a **narrowband input and flatten the amplitude across a relatively wide frequency band**. To a narrowband receiver, the transmitted signal looks like low-level noise because its RF energy is spread across a very wide band. The key to direct-sequence transmission is that any modulation of the RF carrier is also spread
+across the frequency band. **Receivers can monitor a wide frequency band and look for changes that occur across the entire band. The original signal can be recovered with a correlator, which inverts the spreading process.**
+
+
+At a high level, a **correlator simply looks for changes to the RF signal that occur across the entire frequency band.** Correlation gives direct-sequence transmissions a great deal of protection against interference. Noise tends to take the form of relatively narrow pulses that, by definition, do not produce coherent effects across the entire frequency band. Therefore, the correlation function spreads out noise across the band, and the correlated
+signal shines through.
+
+![image](https://user-images.githubusercontent.com/69865283/203680673-dbb966c7-baed-480d-87f0-327e4d4be235.png)
+
+### working
+
+Direct-sequence modulation works by applying a chipping sequence to the data stream. A chip is a binary digit used by the spreading process. Bits are higher-level data, while chips are binary numbers used in the encoding process. There's no mathematical difference between a bit and a chip, but spread-spectrum developers have adopted this terminology to indicate that chips are only a part of the encoding and transmission process and do not carry any data. Chipping streams, which are also called pseudorandom noise codes (PN codes), must run at a much higher rate than the underlying data.
+
+Several chips are used to encode a single bit into a series of chips. The high-frequency chipped signal is transmitted on an RF carrier. At the other
+end, a correlator compares the received signal to the same PN sequence to determine if the encoded bit was a or a 1. 
+
+![image](https://user-images.githubusercontent.com/69865283/203680951-3a4d8f5a-2ed0-4b35-98ff-17bfae39772f.png)
+
+The process of encoding a low bit rate signal at a high chip rate has the side effect of spreading the signal's power over a much wider bandwidth. One of the most important quantities in a direct-sequence system is its spreading ratio, which is the number of chips used to transmit a single bit. 
+
+**Higher spreading ratios improve the ability to recover the transmitted signal but require a higher chipping rate and a larger frequency band. Doubling the spreading ratio requires doubling the chipping rate and doubles the required bandwidth as well. **
+
+There are two costs to increased chipping ratios. 
+
+- One is the direct cost of more expensive RF components operating at the higher frequency, and 
+
+- the other is an indirect cost in the amount of bandwidth required. 
+
+Therefore, in designing directsequence systems for the real world, **the spreading ratio should be as low as possible to meet design requirements and to avoid wasting bandwidth.**
+
+Direct-sequence modulation trades bandwidth for throughput. It is easier to achieve high throughput using direct-sequence techniques than with frequency hopping.
+
+
+#### working example
+
+Suppose we send 2bit data 1 and 0.
+
+In DSSS, we now encode this data with the PN sequence(Pseduonoise) or chips (Higher data/bit rate than the data)
+
+![image](https://user-images.githubusercontent.com/69865283/203681546-cfa2659d-551b-4b2b-b2b2-4abbd6c9ae2b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/203681698-234e85e0-63c3-434f-ae37-a44be4523661.png)
+
+Now, we will use the XOR gate to encode and modulate the data.
+
+![image](https://user-images.githubusercontent.com/69865283/203681955-c31b9214-f2f1-4965-8d09-38024c3775cd.png)
+
+
+By doing so the 2 bit rate data is encoded and modulate to form higher data rate(narrow to spread). 
+
+This will be reversed by the correlator function at the receiver side.
 
 
 ## Orthogonal Frequency Division Multiplexing (OFDM)
