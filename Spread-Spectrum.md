@@ -160,6 +160,17 @@ By doing so the 2 bit rate data is encoded and modulate to form higher data rate
 
 This will be reversed by the correlator function at the receiver side.
 
+## High Rate DSSS - HR/DSSS
+
+The initial version of the standard defined FH and DS PHYs, but they were only capable of data rates up to 2 Mbps.
+
+802.11b adds another physical layer into the mix. It uses the same MAC as all the other physical layers and is based on direct-sequence modulation. However, it enables transmission at up to 11 Mbps, which is adequate for modern networks. Higher data rates led to a stunning commercial success. 802.11b has blazed new trails where other wireless technologies failed to make an impact. The 802.11b PHY is also known as the high-rate, direct-sequence PHY, abbreviated HR/DS or HR/DSSS. Even though the modulation is different, the operating channels are exactly the same as the channels used by the original
+low-rate direct sequence. 
+
+
+
+
+
 
 ## Orthogonal Frequency Division Multiplexing (OFDM)
 
