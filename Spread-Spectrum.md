@@ -1,3 +1,36 @@
+# modulation
+
+Consider a data signal (music, voice,...) we need a carrier wave to deliver our data signal.
+
+In general, the frequency of carrier wave is higher than that of data signal.
+
+![image](https://user-images.githubusercontent.com/69865283/203800790-485f99c2-e13c-4e8e-a360-0497bae099df.png)
+
+Modulation is the process of imposing a data signal wave onto a carrier wave.
+
+![image](https://user-images.githubusercontent.com/69865283/203801291-260c8f6b-6c0a-49e6-8d0f-a327e44459d6.png)
+
+## why do we need modulation
+
+> Why don't we send data signal directly?
+
+Lets take a example, if we throw a paper it can be throews to a shorter distance, if throw the paper by wrapping it with a stone it can move little far.
+
+so here paper is the data signal and the stone is the carrier signal.
+
+The same way, the need to modulation can be many reasons here are some
+
+- Data signal wave is a low frequency signal wave (so it can't travel long distance)
+
+Lower the frequency is more suspectible to interference  than higher-frequency wave. Modulation makes the data signal wave a higher frequency wave.
+
+- Higher frequency wave would have more bandwidth and thus carrying more data.
+
+- lower frequency signals would require a much larger-size antenna at the receiving end.
+
+Modulation reduce the antenna size with the increase of the wave frequency.
+
+
 # Why we need to use spread spectrum.
 
 > We could send the data(signals) in the single frequency, why do we need to use the spread spectrum instead of narrow band?
