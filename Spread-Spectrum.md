@@ -183,6 +183,8 @@ CCK uses the code word to carry information, as well as simply to spread the sig
 
 ## Orthogonal Frequency Division Multiplexing (OFDM)
 
+> OFDM  is the variation of FDM(Frequency Division Multiplexing)
+
 OFDM divides an available channel into several subchannels and encodes a portion of the signal across each subchannel in parallel. The technique is similar to the Discrete Multi-Tone (DMT) technique used by some DSL modems. Clause 17, added with 802.11a, specifies the OFDM PHY.
 
 
