@@ -194,6 +194,25 @@ The 5-GHz bands that are reserved for unlicensed use are designated as the Unlic
 
 ### FDM
 
+> FDM allows multiple users to share one link by dividing available bandwidth into different non-overlapping sub channels. A Guard band, a narrow frequency range is inserted between adjacent sub channels so that different signals travel separately and simultaneously without interfering with each other. 
+
+> In OFDM, those subchannels are place closely but actually they are overlapped. OFDM avoid interference by combining the user signal in a way they are orthognal to each other. **Orthogonal means the 2 or more objects acts independently**
+
+Orthogonal Example:
+
+Consider the 3 user signals which are placed orthogonal to each other.
+
+- When one user signal is at its peak the reaming other signals are 0 or null.
+
+![image](https://user-images.githubusercontent.com/69865283/203887204-3096bdb7-5728-44f7-89b7-73c03140ebff.png)
+
+**Orthogonal means signals are multiplexed in a way  that the peak of one signal occurs at null of other neighbour signals.**
+
+At the receiver end the De-multiplexer separate them based on the orthogonal feature.
+
+![image](https://user-images.githubusercontent.com/69865283/203887592-4df3126f-76c3-4744-a8a5-193215c02d4d.png)
+
+
 Each user was given an exclusive channel, and guard bands were used to ensure that spectral leakage from one user did not cause problems for users of adjacent channels.
 
 ![image](https://user-images.githubusercontent.com/69865283/203884959-56a8b693-898f-42c3-b9c5-3a796a75a2a0.png)
