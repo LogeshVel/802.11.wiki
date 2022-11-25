@@ -167,6 +167,19 @@ The initial version of the standard defined FH and DS PHYs, but they were only c
 802.11b adds another physical layer into the mix. It uses the same MAC as all the other physical layers and is based on direct-sequence modulation. However, it enables transmission at up to 11 Mbps, which is adequate for modern networks. Higher data rates led to a stunning commercial success. 802.11b has blazed new trails where other wireless technologies failed to make an impact. The 802.11b PHY is also known as the high-rate, direct-sequence PHY, abbreviated HR/DS or HR/DSSS. Even though the modulation is different, the operating channels are exactly the same as the channels used by the original
 low-rate direct sequence. 
 
+802.11 direct-sequence systems use a rate of 11 million chips per second. The original DS PHYs divided the chip stream up into a series of 11-bit Barker words and transmitted 1 million Barker words per second. Each word encoded either one bit or two bits for a corresponding data rate of 1.0 Mbps or 2.0 Mbps, respectively.
+
+### Complementary code keying
+
+Instead of continuing with straight phase-shift keying, the IEEE 802.11 working group turned to an alternate encoding method. Complementary code keying (CCK) divides the **chip stream into a series of 8-bit code symbols**, so the underlying transmission is based on a series of **1.375 million code symbols per second**. CCK is based on sophisticated mathematical transforms that allow the use of a few **8-bit sequences to encode 4 or even 8 bits per code word**, for a data throughput of **5.5 Mbps or 11 Mbps**. In addition, the mathematics underlying CCK transforms allow receivers to distinguish between different codes easily, even in the presence of interference and multipath fading.
+
+
+It is quite similar to the chipping process used by the slower direct-sequence layers; the difference is that the code words are derived partially from the data.
+
+CCK uses the code word to carry information, as well as simply to spread the signal. Several phase angles are used to prepare a complex code word of eight bits.
+
+![image](https://user-images.githubusercontent.com/69865283/203883668-4f4aa255-af74-4636-86a0-67f61d565ea3.png)
+
 
 
 
