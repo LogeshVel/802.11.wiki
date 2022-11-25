@@ -181,13 +181,27 @@ CCK uses the code word to carry information, as well as simply to spread the sig
 ![image](https://user-images.githubusercontent.com/69865283/203883668-4f4aa255-af74-4636-86a0-67f61d565ea3.png)
 
 
-
-
-
-
 ## Orthogonal Frequency Division Multiplexing (OFDM)
 
 OFDM divides an available channel into several subchannels and encodes a portion of the signal across each subchannel in parallel. The technique is similar to the Discrete Multi-Tone (DMT) technique used by some DSL modems. Clause 17, added with 802.11a, specifies the OFDM PHY.
+
+
+The 5-GHz bands that are reserved for unlicensed use are designated as the Unlicensed National Information Infrastructure (U-NII). The U-NII bands provide more spectrum space than the 2.4-GHz bands and are much less heavily used; there are very few devices on the market that operate in these bands. The 802.11a working group is responsible for developing physical layers for high-rate wireless service on the 5-GHz bands.
+
+**OFDM is closely related to plain old frequency division multiplexing (FDM)**. Both divide the available bandwidth into slices called **carriers or subcarriers** and make those carriers available as distinct channels for data transmission. **OFDM boosts throughput by using several subcarriers in parallel and multiplexing data over the set of subcarriers**. 
+
+### FDM
+
+Each user was given an exclusive channel, and guard bands were used to ensure that spectral leakage from one user did not cause problems for users of adjacent channels.
+
+![image](https://user-images.githubusercontent.com/69865283/203884959-56a8b693-898f-42c3-b9c5-3a796a75a2a0.png)
+
+The trouble with traditional **FDM is that the guard bands waste bandwidth** and thus reduce capacity. To wasting transmission capacity with unused guard bands, OFDM selects channels that overlap but do not interfere with each other.
+
+![image](https://user-images.githubusercontent.com/69865283/203885060-e2d5e366-ddc3-42b6-87ae-83a92c9c1589.png)
+
+
+
 
 
 
