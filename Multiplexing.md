@@ -44,8 +44,9 @@ Three different users are sending their data over the same channel. FDM combines
 
 ![image](https://user-images.githubusercontent.com/69865283/204091798-fe39b11a-7a67-4c39-a217-3b75656923be.png)
 
+**Broadband transmission deals with analog signals which are in the form of optical or RF Waves.** Broadband allows multiple transmission at the same time. They can share one channel by using different frequency range. Thus, FDM is used in the broadband system.
 
-
+![image](https://user-images.githubusercontent.com/69865283/204092025-7873d978-b9aa-47a8-8389-f924e6c30bca.png)
 
 
 
