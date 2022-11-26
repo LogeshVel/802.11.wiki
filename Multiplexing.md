@@ -14,5 +14,37 @@ At the transmission end, the multiplexer divides time into different segments wh
 
 At the receiving end, the demux separates them
 
+![image](https://user-images.githubusercontent.com/69865283/204091411-68b24d9d-5b1b-4ae1-8e6e-115e2f0cd7a8.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204091425-1a9c098b-167f-41b0-ab3b-2e446a01873d.png)
+
+This leads to STDM
+
+
+# STDM
+
+Statistical Time Division Multiplexing (STDM)
+
+![image](https://user-images.githubusercontent.com/69865283/204091596-dcd30c91-f0bd-4a34-871f-a8338cb2cb87.png)
+
+
+# FDM
+
+Frequency Division Multiplexing. It deals with the analog signals. 
+
+
+![image](https://user-images.githubusercontent.com/69865283/204091722-bc1f5daf-1804-47bc-8a40-fbc3b715c135.png)
+
+Three different users are sending their data over the same channel. FDM combines these signals together and send them simultaneously as they travel separately in their own non-overlapping sub-channels.
+
+![image](https://user-images.githubusercontent.com/69865283/204091798-fe39b11a-7a67-4c39-a217-3b75656923be.png)
+
+
+
+
+
+
+
+
 
 
