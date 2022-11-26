@@ -1,1 +1,17 @@
-[RRM Basics](https://mrncciew.com/category/rrm/)
+[RRM Basics - mrncciew](https://mrncciew.com/2013/03/16/rrm-basics/)
+
+
+**0dBm is very good signal, -90dBm is a weaker signal**
+
+![image](https://user-images.githubusercontent.com/69865283/204092780-ef15ad15-7f3d-4e40-8a86-d42f89ea7581.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204092901-bc482546-d372-44bc-b6f7-5d343b7589cf.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204092912-1bc19f54-c14c-4de0-870f-71d0051b4468.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204092944-275bdf54-0672-4541-9e88-c8447fc9b286.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204093214-ab264b5a-a760-48f7-a170-4a565a172a64.png)
+
+![image](https://user-images.githubusercontent.com/69865283/204093446-5023d287-240a-444d-b9a2-dc14a69011ba.png)
+
