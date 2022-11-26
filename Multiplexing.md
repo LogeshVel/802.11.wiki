@@ -27,6 +27,11 @@ Statistical Time Division Multiplexing (STDM)
 
 ![image](https://user-images.githubusercontent.com/69865283/204091596-dcd30c91-f0bd-4a34-871f-a8338cb2cb87.png)
 
+## TDM and STDM
+
+![image](https://user-images.githubusercontent.com/69865283/204091867-9fe96cad-6c4c-411c-833b-7a0b23e661d9.png)
+
+Ethernet is an example of baseband system.
 
 # FDM
 
