@@ -20,6 +20,14 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/204136469-e457e57f-4d86-4a43-b7f7-c7008830187e.png)
 
+# Power Control
+
+![image](https://user-images.githubusercontent.com/69865283/204136827-d4723ff9-a62d-429d-adaa-bb857820fa6e.png)
+
+# Coverage Hole Detection
+
+![image](https://user-images.githubusercontent.com/69865283/204136946-8b896588-59a3-45be-966e-0d95119ee6ac.png)
+
 
 
 
