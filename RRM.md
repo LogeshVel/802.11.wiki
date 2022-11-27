@@ -16,7 +16,10 @@
 ![image](https://user-images.githubusercontent.com/69865283/204093446-5023d287-240a-444d-b9a2-dc14a69011ba.png)
 
 
-# Channel Assignment
+# Dynamic Channel Assignment
+
+![image](https://user-images.githubusercontent.com/69865283/204137607-cdaadf68-dcda-41b8-814e-b855a667f1bb.png)
+
 
 ![image](https://user-images.githubusercontent.com/69865283/204136469-e457e57f-4d86-4a43-b7f7-c7008830187e.png)
 
