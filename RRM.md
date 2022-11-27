@@ -26,6 +26,9 @@
 
 # Coverage Hole Detection
 
+![image](https://user-images.githubusercontent.com/69865283/204137275-47397ee3-a595-4532-b46d-c75f17e7ae98.png)
+
+
 ![image](https://user-images.githubusercontent.com/69865283/204136946-8b896588-59a3-45be-966e-0d95119ee6ac.png)
 
 
