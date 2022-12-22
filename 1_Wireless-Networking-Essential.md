@@ -104,6 +104,25 @@ It's going to look something like this. In this example, the blue arrows represe
 ![image](https://user-images.githubusercontent.com/69865283/209174081-6483d2c6-f6a6-4938-b84a-85bf29431ada.png)
 
 
+# 802.11n - WiFi4
+
+![image](https://user-images.githubusercontent.com/69865283/209174501-db26926d-6349-4991-9e5e-86f57b3cb8f6.png)
+
+# 802.11ac - WiFi5
+
+![image](https://user-images.githubusercontent.com/69865283/209174591-a3b979b6-9ac8-403f-a00f-60acfa37910e.png)
+
+# 802.11ax - WiFi6
+
+![image](https://user-images.githubusercontent.com/69865283/209175033-461792b9-9212-42ed-a7b4-10c2757fb9bd.png)
+
+
+
+
+
+
+
+
 
 
 
