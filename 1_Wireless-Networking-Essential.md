@@ -117,6 +117,31 @@ It's going to look something like this. In this example, the blue arrows represe
 ![image](https://user-images.githubusercontent.com/69865283/209175033-461792b9-9212-42ed-a7b4-10c2757fb9bd.png)
 
 
+# Wireless Security
+
+![image](https://user-images.githubusercontent.com/69865283/209175393-7bc15e7a-fc4d-490b-840b-c3b3fbba734d.png)
+
+## WEP
+
+![image](https://user-images.githubusercontent.com/69865283/209175473-a6ac4eb7-d116-4874-aa77-ba3480741ba7.png)
+
+With the RC4 encryption algorithm, we use something called an initialization vector, or IV for short. And this IV is combined with the shared secret key that we configure on our access point, and our wireless clients. And that's applied to the string of data we want to encrypt, and the resulting encrypted string of data is called ciphertext. And with WEP, the IV was only 24 bits in length. And the key could be either 40 bits or 104 bits in length. But since the IV was only 24 bits long, it became mathematically possible to capture enough encrypted packets and determine what the shared secret key was. In fact, if you were able to capture about 30000 packets containing initialization vectors, you had about a 50/50 shot of getting that shared secret key. And once you captured around 800000 initialization vectors, it was almost a guarantee that you would be able to calculate that shared secret key. In fact, on average, it takes about three minutes to crack a web password. So we do not want to use it. Also, the idea of having the same key configured on our access point and all of our wireless clients, that doesn't scale very well.
+
+![image](https://user-images.githubusercontent.com/69865283/209175778-acc29ef3-2c10-4858-a21a-d03bda468f6e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209175951-9152302b-0806-4396-8a99-d067381fbdbb.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209176141-c0c85807-c250-4840-a753-d26ce45aec85.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209176279-075aa437-4a3e-4aa4-8094-4277a7cd67bc.png)
+
+WPA/2/3
+
+![image](https://user-images.githubusercontent.com/69865283/209176626-aa4a3455-1340-4126-97d9-2055f8b36782.png)
+
+![image](https://user-images.githubusercontent.com/69865283/209176724-b0e87edb-6385-476f-a016-2813ac16dff1.png)
+
+
 
 
 
