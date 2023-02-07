@@ -1,3 +1,7 @@
+# 4 way handshake
+
+[Reference](https://www.wifi-professionals.com/2019/01/4-way-handshake)
+
 # Wireless Encryption
 
 The two most common types of wireless encryption are Wired Equivalent Privacy (WEP) and Wi-Fi Protected Access (WPA). 
