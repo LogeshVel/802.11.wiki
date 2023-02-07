@@ -1,5 +1,18 @@
 # 4 way handshake
 
+![image](https://user-images.githubusercontent.com/69865283/217133689-0c9345cf-c3d3-49f6-b0af-b2abda26bbb3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/217133729-62c8cf86-f88f-44be-8df5-9b73487bb5ac.png)
+
+![image](https://user-images.githubusercontent.com/69865283/217133816-a44d47fc-3bff-410d-a1f2-7791560372ec.png)
+
+![image](https://user-images.githubusercontent.com/69865283/217133853-412f4bb6-ba04-4578-80cf-f0a021ed83f2.png)
+
+![image](https://user-images.githubusercontent.com/69865283/217133872-2cfa0452-d76c-4083-a75c-4ffacdba8a0b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/217134083-6d1cc474-5b42-455d-874b-ce1eeaee5107.png)
+
+
 [Reference](https://www.wifi-professionals.com/2019/01/4-way-handshake)
 
 # Wireless Encryption
